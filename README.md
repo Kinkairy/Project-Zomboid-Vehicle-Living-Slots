@@ -1,6 +1,6 @@
-# Mobile Living 3.12
+# Mobile Living 3.12.1
 
-## 3.12.1 source candidate
+## 3.12.1
 
 The Neat Crafting compatibility fix keeps the recipe panel bound to an installed coffee maker or toaster. Vehicle Salvage Overhaul now requires VLS storage to be emptied and VLS equipment to be uninstalled before the vehicle can be salvaged. See the [salvage compatibility notes and recovery design](docs/vso-salvage-compatibility.md).
 
@@ -8,7 +8,7 @@ The Neat Crafting compatibility fix keeps the recipe panel bound to an installed
 
 Refactored the shared framework for installation, power, water supply and equipment checks; classified living and overhead spaces using vanilla furniture dimensions and expanded furniture and appliance support; fixed roof-light flicker and F700 fuel-can operations, and reduced roof-rack collision wear.
 
-Furniture installation now follows vanilla movability, dimensions and placement properties. Existing small appliances in living spaces remain usable; once removed, reinstall them according to the new overhead-space rules. See the [bilingual3.12 release notes](docs/release-3.12.md) and space lists in the Workshop description.
+Furniture installation now follows vanilla movability, dimensions and placement properties. Existing small appliances in living spaces remain usable; once removed, reinstall them according to the new overhead-space rules. See the [bilingual3.12 release notes](docs/release-3.12.md) for the space lists.
 
 Rear living-space zombie concealment is deferred as TODO. This release does not implement invisibility; the retained cabin file only removes marked curtain objects left by the withdrawn test.
 

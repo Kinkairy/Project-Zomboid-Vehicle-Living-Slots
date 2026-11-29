@@ -1,6 +1,6 @@
 # Vehicle Salvage Overhaul compatibility
 
-## Protection in the 3.12.1 source candidate
+## Protection in 3.12.1
 
 With Vehicle Salvage Overhaul enabled, uninstall Mobile Living equipment and empty its storage before salvaging the vehicle. This includes nested bags, separate freezer compartments, roof storage and the mounted generator. Use each part's normal removal procedure. Disconnect a running or connected generator before uninstalling it. Dismantle permanently fitted frames and racks using their normal mechanics actions after emptying their attachments and storage.
 
