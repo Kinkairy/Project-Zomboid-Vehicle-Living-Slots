@@ -1,6 +1,7 @@
 {
   "ContextMenu_VLSFillWaterTank": "Fill Water Tank",
   "ContextMenu_VLSNoAuxPower": "The auxiliary battery has no power",
+  "ContextMenu_VLSUnloadBeforeSalvage": "Empty storage and remove Mobile Living equipment before salvaging this vehicle.",
   "ContextMenu_VLSGeneratorConnect": "Connect generator to building power",
   "ContextMenu_VLSGeneratorDisconnect": "Disconnect and stow generator",
   "ContextMenu_VLSPantryCoffeeMug": "Make Coffee (Mug)",

@@ -49,6 +49,11 @@ def validate(root, candidate_name="candidate-f700-0.1.0.json"):
         require(core[path] == change["before"], "Override baseline mismatch: " + path)
         require(change["before"] != change["after"], "Redundant override: " + path)
         core[path] = change["after"]
+    for path, digest in candidate.get("core_additions", {}).items():
+        safe_path(path)
+        require(path.startswith("VehicleLivingSlots/") and path not in core,
+            "Addition outside the core or already published: " + path)
+        core[path] = digest
     for path, change in candidate.get("adapter_overrides", {}).items():
         safe_path(path)
         require(path.startswith("VehicleLivingSlotsKI5Campers/") and path in core,

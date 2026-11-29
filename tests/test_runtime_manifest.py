@@ -57,6 +57,18 @@ class CandidateValidation(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, message):
             validate(self.root)
 
+    def test_candidate_tracks_new_core_file_without_changing_published_baseline(self):
+        new_part = "VehicleLivingSlots/common/salvage.lua"
+        (self.folder / new_part).write_bytes(b"guard")
+        self.candidate["core_additions"] = {new_part: digest(b"guard")}
+        expected = {path.relative_to(self.folder).as_posix(): digest(path.read_bytes())
+                    for path in self.folder.rglob("*") if path.is_file()}
+        self.candidate["file_count"] = len(expected)
+        self.candidate["runtime_sha256"] = fingerprint(expected)
+        self.write("candidate-f700-0.1.0.json", self.candidate)
+        core, _ = validate(self.root)
+        self.assertEqual(core["files"][new_part], digest(b"guard"))
+
     def test_reviewed_candidate_passes_and_exports_only_core(self):
         core, candidate = validate(self.root)
         self.assertEqual(set(core["files"]), {self.core, self.camper})

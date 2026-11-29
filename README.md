@@ -1,5 +1,9 @@
 # Mobile Living 3.12
 
+## 3.12.1 source candidate
+
+The Neat Crafting compatibility fix keeps the recipe panel bound to an installed coffee maker or toaster. Vehicle Salvage Overhaul now requires VLS storage to be emptied and VLS equipment to be uninstalled before the vehicle can be salvaged. See the [salvage compatibility notes and recovery design](docs/vso-salvage-compatibility.md).
+
 ## 3.12 shared framework refactor
 
 Refactored the shared framework for installation, power, water supply and equipment checks; classified living and overhead spaces using vanilla furniture dimensions and expanded furniture and appliance support; fixed roof-light flicker and F700 fuel-can operations, and reduced roof-rack collision wear.

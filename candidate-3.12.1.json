@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "version": "3.12.1",
+  "status": "source-candidate-not-deployed",
+  "published_manifest": "release-core-3.12.json",
+  "published_manifest_sha256": "60f85cc791b117feaf74b1e6c00fe203085fc2efef1dca5123ac440b168debca",
+  "published_runtime_sha256": "048c4ef65c66301c8739f406c80cb0ebb3a4155d869b88a19caac800a56c0638",
+  "addon_manifest": "release-f700-3.12.json",
+  "addon_runtime_sha256": "444aa6efdc21c678c63fab453b406426b55d9130fa609573eddd5007db5a8966",
+  "core_overrides": {
+    "VehicleLivingSlots/42.20/mod.info": {
+      "before": "cab07a05562b5205074d0623a026c68626c8313659fe87f0b671814b81fab684",
+      "after": "eaf5c14facf78a182e33dd2a7e9e029dd140e267fb19412079e86fd98caa6520"
+    },
+    "VehicleLivingSlots/common/media/lua/client/VLS_PantryMenu.lua": {
+      "before": "9e4f37ac7aa881b48b27a1a968fbe9e95dac754c57156d0770e25a3145dd3453",
+      "after": "4964733cebb872d0f8e2d5dc62e5f2afb8ebe9cba951b83b663c6a5c9ca169dc"
+    },
+    "VehicleLivingSlots/common/media/lua/shared/Translate/CH/ContextMenu.json": {
+      "before": "134814338cbd2f9aca8c790ae57fd5fbf6ff154461a6cf7104644da6553e9ac7",
+      "after": "7bb26045d7b9a8fb0b6c7bf24b445034d20d9041efa0f4e61edfb7e4b03a9373"
+    },
+    "VehicleLivingSlots/common/media/lua/shared/Translate/CN/ContextMenu.json": {
+      "before": "4eb1dec2d3b48232d3942e7acaf334fa0c587548b023c955dff04f4cb3af9a18",
+      "after": "8d2b3a55d811ae2e4941f56a37b5d133fb254f3e314337575d5c04008aa41f8b"
+    },
+    "VehicleLivingSlots/common/media/lua/shared/Translate/EN/ContextMenu.json": {
+      "before": "76826269f6c878e13862d535f9c098c1acbebcd2a455072ab265287f4912d4aa",
+      "after": "bb3d2bc4ed5f1bbc00f8f6ceb6164b74399a7cd57532bb1d8839cefcd7033374"
+    },
+    "VehicleLivingSlots/mod.info": {
+      "before": "cab07a05562b5205074d0623a026c68626c8313659fe87f0b671814b81fab684",
+      "after": "eaf5c14facf78a182e33dd2a7e9e029dd140e267fb19412079e86fd98caa6520"
+    }
+  },
+  "adapter_overrides": {},
+  "file_count": 318,
+  "runtime_sha256": "fa9ae5eeac4e40531c3187c80542d8c9bf1c55d6b9f28e35f6bac4ac1161f6fc",
+  "core_additions": {
+    "VehicleLivingSlots/common/media/lua/shared/VLS_VehicleSalvageCompat.lua": "24a6af977cb6231565feb0fb1d79093cf9d53e618965e9a877f7a3010b350658"
+  }
+}

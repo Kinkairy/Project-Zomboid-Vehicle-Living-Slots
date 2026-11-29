@@ -1,6 +1,7 @@
 {
   "ContextMenu_VLSFillWaterTank": "給水箱加水",
   "ContextMenu_VLSNoAuxPower": "副電瓶沒有電",
+  "ContextMenu_VLSUnloadBeforeSalvage": "拆解此車前，請清空置物格並拆下房車設備。",
   "ContextMenu_VLSGeneratorConnect": "連接發電機向建築供電",
   "ContextMenu_VLSGeneratorDisconnect": "斷開供電並收回發電機",
   "ContextMenu_VLSPantryCoffeeMug": "泡咖啡（馬克杯）",

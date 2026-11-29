@@ -24,6 +24,14 @@
       "runtime_group": "workshop/Contents/mods/VehicleLivingSlots/common/media/lua/shared/Translate/{LOCALE}/ContextMenu.json"
     },
     {
+      "key": "ContextMenu_VLSUnloadBeforeSalvage",
+      "en": "Empty storage and remove Mobile Living equipment before salvaging this vehicle.",
+      "cn": "拆解此车前，请清空储物格并拆下房车设备。",
+      "ch": "拆解此車前，請清空置物格並拆下房車設備。",
+      "reviewed": true,
+      "runtime_group": "workshop/Contents/mods/VehicleLivingSlots/common/media/lua/shared/Translate/{LOCALE}/ContextMenu.json"
+    },
+    {
       "key": "Fluid_Container_LargeVanWaterTank",
       "en": "Large Van Water Tank",
       "cn": "大型厢车水箱",
